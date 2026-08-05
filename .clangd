@@ -1,0 +1,16 @@
+CompileFlags:
+  Add:
+    - -Iinclude
+    - -march=x86_64
+    - -ffreestanding
+    - -nostdinc
+    - -nostdinc++
+    - -mno-red-zone
+    - -fno-stack-protector
+    - -fno-pic
+    - -Iinclude
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+  Remove:
+    - -Werror
